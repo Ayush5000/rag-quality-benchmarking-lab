@@ -1,0 +1,37 @@
+# ----- Secrets (KABHI commit nahi) -----
+.env
+.env.*
+!.env.example
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ----- Virtual environment -----
+venv/
+.venv/
+env/
+
+# ----- Project runtime data -----
+data/uploads/
+data/chroma_db/
+data/cache/
+data/reports/
+data/logs/
+data/*.db
+data/*.sqlite3
+*.db
+*.sqlite3
+
+# ----- Streamlit -----
+.streamlit/secrets.toml
+
+# ----- Editor / OS -----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

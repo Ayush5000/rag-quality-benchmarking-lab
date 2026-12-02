@@ -1,0 +1,11 @@
+# ===== Phase 1: Foundation =====
+streamlit>=1.40.0
+pandas>=2.2.0
+plotly>=5.24.0
+python-dotenv>=1.0.1
+pytest>=8.0.0
+
+# ===== Aane wale phases (abhi install NAHI karna) =====
+# Phase 2: chromadb, sentence-transformers, pypdf
+# Phase 3: openai, langchain-text-splitters
+# Phase 10: reportlab (PDF reports)
