@@ -39,6 +39,7 @@ def retrieve_chunks(query: str, chunks: list, top_k: int = 3):
             continue
 
         results.append({
+            "filename": chunks[index].get("filename"),
             "chunk_id": chunks[index]["chunk_id"],
             "text": chunks[index]["text"],
             "word_count": chunks[index]["word_count"],

@@ -1,6 +1,8 @@
 
 from fastapi import FastAPI, UploadFile, File, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from app.services.retrieval import retrieve_chunks
+document_store = {}
 
 from app.services.document_processor import extract_text
 from app.services.chunking import split_into_chunks
@@ -58,6 +60,10 @@ async def upload_document(file: UploadFile = File(...)):
             chunk_size=100,
             overlap=15
         )
+        for chunk in chunks:
+            chunk["filename"] = file.filename
+
+        document_store[file.filename] = chunks
         
 
         return {
@@ -68,6 +74,8 @@ async def upload_document(file: UploadFile = File(...)):
             "total_chunks": len(chunks),
             "chunks": chunks
         }
+        
+        
 
     except ValueError as error:
         raise HTTPException(
@@ -77,3 +85,64 @@ async def upload_document(file: UploadFile = File(...)):
 
     finally:
         await file.close()
+
+
+    
+@app.get("/documents")
+def list_documents():
+    return {
+        "total_documents": len(document_store),
+        "documents": [
+            {
+                "filename": filename,
+                "total_chunks": len(chunks)
+            }
+            for filename, chunks in document_store.items()
+        ]
+    }
+
+
+@app.post("/retrieve")
+def retrieve_document_chunks(
+    query: str,
+    filename: str = None,
+    top_k: int = 3
+):
+    if not query.strip():
+        raise HTTPException(
+            status_code=400,
+            detail="Query cannot be empty."
+        )
+
+    if top_k < 1 or top_k > 10:
+        raise HTTPException(
+            status_code=400,
+            detail="top_k must be between 1 and 10."
+        )
+
+    if filename:
+        if filename not in document_store:
+            raise HTTPException(
+                status_code=404,
+                detail="Document not found."
+            )
+        chunks = document_store[filename]
+    else:
+        chunks = [
+            chunk
+            for document_chunks in document_store.values()
+            for chunk in document_chunks
+        ]
+
+    results = retrieve_chunks(
+        query=query,
+        chunks=chunks,
+        top_k=top_k
+    )
+
+    return {
+        "query": query,
+        "total_results": len(results),
+        "results": results
+    }
+
