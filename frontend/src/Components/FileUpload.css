@@ -1,0 +1,85 @@
+
+.upload-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 25px;
+}
+
+.upload-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.upload-header h3 {
+  margin: 0;
+  color: #111827;
+  font-size: 17px;
+}
+
+.upload-header p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 7px 0 0;
+}
+
+.upload-icon {
+  font-size: 27px;
+  color: #0284c7;
+}
+
+.upload-area {
+  border: 2px dashed #cbd5e1;
+  border-radius: 10px;
+  padding: 35px 15px;
+  text-align: center;
+  display: block;
+  cursor: pointer;
+  background: #f8fafc;
+}
+
+.upload-area:hover {
+  border-color: #0284c7;
+  background: #f0f9ff;
+}
+
+.upload-area input {
+  display: none;
+}
+
+.upload-symbol {
+  font-size: 35px;
+  color: #0284c7;
+}
+
+.upload-area h4 {
+  color: #1e293b;
+  margin: 12px 0 6px;
+}
+
+.upload-area p {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.selected-file {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #334155;
+}
+
+.selected-file button {
+  border: none;
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 7px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
