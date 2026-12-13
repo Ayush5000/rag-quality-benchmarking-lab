@@ -1,6 +1,9 @@
 from contextlib import asynccontextmanager
-from fastapi import FastAPI, Request
+from pathlib import Path
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from app import config
 from app.database import initialize_database
@@ -55,8 +58,8 @@ async def add_security_headers(request: Request, call_next):
     return response
 
 
-@app.get('/')
-def home():
+@app.get('/api/status')
+def api_status():
     return {'status': 'success', 'version': '4.0.0', 'environment': config.APP_ENV}
 
 
@@ -75,3 +78,34 @@ app.include_router(benchmarks_router.router)
 app.include_router(failures_router.router)
 app.include_router(reports_router.router)
 app.include_router(settings_router.router)
+
+FRONTEND_DIST_DIR = (Path(__file__).resolve().parents[1] / 'frontend' / 'dist').resolve()
+_API_PREFIXES = (
+    'auth/', 'dashboard', 'documents', 'rag', 'retrieve', 'evaluate',
+    'experiments', 'reports', 'rag-systems', 'playground', 'datasets',
+    'benchmarks', 'failures', 'settings', 'database', 'health', 'api/', 'docs', 'openapi.json',
+)
+
+if (FRONTEND_DIST_DIR / 'assets').is_dir():
+    app.mount('/assets', StaticFiles(directory=str(FRONTEND_DIST_DIR / 'assets')), name='frontend-assets')
+
+
+@app.get('/')
+def home():
+    index_file = FRONTEND_DIST_DIR / 'index.html'
+    if index_file.is_file():
+        return FileResponse(index_file)
+    return {'status': 'success', 'version': '4.0.0', 'environment': config.APP_ENV}
+
+
+@app.get('/{full_path:path}', include_in_schema=False)
+def spa_fallback(full_path: str):
+    if any(full_path == p.rstrip('/') or full_path.startswith(p) for p in _API_PREFIXES):
+        raise HTTPException(status_code=404, detail='Not Found')
+    index_file = FRONTEND_DIST_DIR / 'index.html'
+    if not index_file.is_file():
+        raise HTTPException(status_code=404, detail='Frontend build not found')
+    candidate = (FRONTEND_DIST_DIR / full_path).resolve()
+    if candidate.is_relative_to(FRONTEND_DIST_DIR) and candidate.is_file():
+        return FileResponse(candidate)
+    return FileResponse(index_file)

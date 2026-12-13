@@ -151,3 +151,13 @@ def test_render_postgres_url_and_origin_normalization(monkeypatch):
     assert database.get_database_url() == 'postgresql+psycopg2://u:p@host/db'
     assert config._normalize_origin('raglab-frontend.onrender.com/') == 'https://raglab-frontend.onrender.com'
     assert config._normalize_origin('http://localhost:5173') == 'http://localhost:5173'
+
+
+def test_unified_web_service_serves_health_and_api_404_boundaries(tmp_path, monkeypatch):
+    monkeypatch.setattr(database, 'DATABASE_PATH', tmp_path / 'spa_web.sqlite3')
+    with TestClient(app) as client:
+        assert client.get('/health').json() == {'status': 'healthy'}
+        assert client.get('/api/status').json()['status'] == 'success'
+        # API paths must never be swallowed by SPA fallback
+        assert client.get('/benchmarks/999999').status_code == 401
+        assert client.get('/api/nonexistent').status_code == 404

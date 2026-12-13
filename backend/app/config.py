@@ -36,9 +36,17 @@ def _normalize_origin(raw: str) -> str:
     return origin
 
 
+_raw_cors = os.getenv('CORS_ORIGINS', '').strip()
+if not _raw_cors:
+    _render_url = os.getenv('RENDER_EXTERNAL_URL', '').strip()
+    if APP_ENV == 'production' and _render_url:
+        _raw_cors = _render_url
+    else:
+        _raw_cors = 'http://localhost:5173,http://127.0.0.1:5173'
+
 ALLOWED_ORIGINS = [
     _normalize_origin(x)
-    for x in os.getenv('CORS_ORIGINS', 'http://localhost:5173,http://127.0.0.1:5173').split(',')
+    for x in _raw_cors.split(',')
     if x.strip()
 ]
 if APP_ENV == 'production' and (

@@ -1,6 +1,6 @@
 const _rawApiBase = (import.meta.env.VITE_API_BASE_URL || '').trim().replace(/\/+$/, '');
 const API_BASE_URL = !_rawApiBase
-  ? 'http://127.0.0.1:8000'
+  ? (import.meta.env.DEV ? 'http://127.0.0.1:8000' : '')
   : /^https?:\/\//i.test(_rawApiBase)
     ? _rawApiBase
     : `https://${_rawApiBase}`;
