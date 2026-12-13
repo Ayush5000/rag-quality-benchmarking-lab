@@ -1,0 +1,15 @@
+# ShopEase – Account, Loyalty Rewards & Support
+
+Company: ShopEase (Fictional E-commerce Company)
+
+## 1. Loyalty Rewards Program
+- Registered customers earn 5 ShopEase Points for every $1 spent.
+- 100 ShopEase Points can be redeemed for a $1 discount at checkout, and points expire after 12 months of account inactivity.
+
+## 2. Account & Password Help
+- Customers can reset a forgotten password from the Sign In page using the email verification link valid for 15 minutes.
+- Two-factor authentication (2FA) can be enabled under Account Security settings.
+
+## 3. Customer Support Hours
+- Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST.
+- Standard email tickets receive a first response within 12 hours.

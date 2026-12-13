@@ -1,0 +1,656 @@
+{
+  "name": "ShopEase Multi-Model Benchmark (50 Questions)",
+  "description": "50 curated ShopEase questions covering all 5 policy areas, compatible with Built-in Local RAG, Mock Extractive/Nested RAG, Weak Bot, and OpenAI GPT RAG.",
+  "questions": [
+    {
+      "question": "How many days do customers have to request a refund after delivery?",
+      "expected_answer": "Customers can request a refund within 7 days of delivery.",
+      "reference_contexts": [
+        "Customers can request a refund within 7 days of delivery. Products must be unused and in original packaging. Damaged or defective products are eligible for a refund."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "What condition must returned products be in to qualify for a refund?",
+      "expected_answer": "Products must be unused and returned in their original packaging.",
+      "reference_contexts": [
+        "Customers can request a refund within 7 days of delivery. Products must be unused and in original packaging. Damaged or defective products are eligible for a refund."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Are damaged or defective products eligible for a refund?",
+      "expected_answer": "Yes, damaged or defective products are eligible for a refund.",
+      "reference_contexts": [
+        "Customers can request a refund within 7 days of delivery. Products must be unused and in original packaging. Damaged or defective products are eligible for a refund."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "How many business days does it take to process an approved refund?",
+      "expected_answer": "Approved refunds are processed within 5 to 7 business days.",
+      "reference_contexts": [
+        "Approved refunds are processed within 5 to 7 business days to the original payment method. Cash on Delivery orders are refunded through bank transfer."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "Which account or method receives an approved online refund?",
+      "expected_answer": "Refunds are credited to the original payment method.",
+      "reference_contexts": [
+        "Approved refunds are processed within 5 to 7 business days to the original payment method. Cash on Delivery orders are refunded through bank transfer."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "How are Cash on Delivery (COD) orders refunded?",
+      "expected_answer": "Cash on Delivery orders are refunded through bank transfer.",
+      "reference_contexts": [
+        "Approved refunds are processed within 5 to 7 business days to the original payment method. Cash on Delivery orders are refunded through bank transfer."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "Are ShopEase gift cards refundable?",
+      "expected_answer": "No, gift cards are non-refundable.",
+      "reference_contexts": [
+        "Gift cards are non-refundable. Products damaged due to customer misuse are not eligible for refunds."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "Can a product damaged due to customer misuse be refunded?",
+      "expected_answer": "No, products damaged due to customer misuse are not eligible for refunds.",
+      "reference_contexts": [
+        "Gift cards are non-refundable. Products damaged due to customer misuse are not eligible for refunds."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "How long does standard domestic shipping take?",
+      "expected_answer": "Standard shipping takes 3 to 5 business days across domestic zones.",
+      "reference_contexts": [
+        "Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50. For orders under $50, standard domestic shipping costs a flat $4.99 fee. Express shipping delivers within 24 to 48 hours for an extra $12 fee."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "What is the minimum order amount for free standard domestic shipping?",
+      "expected_answer": "Standard domestic shipping is free on orders above $50.",
+      "reference_contexts": [
+        "Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50. For orders under $50, standard domestic shipping costs a flat $4.99 fee. Express shipping delivers within 24 to 48 hours for an extra $12 fee."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "What is the shipping fee for standard domestic orders under $50?",
+      "expected_answer": "Standard domestic shipping costs a flat $4.99 fee for orders under $50.",
+      "reference_contexts": [
+        "Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50. For orders under $50, standard domestic shipping costs a flat $4.99 fee. Express shipping delivers within 24 to 48 hours for an extra $12 fee."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "How fast is express shipping and how much extra does it cost?",
+      "expected_answer": "Express shipping delivers within 24 to 48 hours for an extra $12 fee.",
+      "reference_contexts": [
+        "Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50. For orders under $50, standard domestic shipping costs a flat $4.99 fee. Express shipping delivers within 24 to 48 hours for an extra $12 fee."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "How many countries does ShopEase support for international shipping?",
+      "expected_answer": "International shipping is available to 35 countries.",
+      "reference_contexts": [
+        "International shipping is available to 35 countries and takes 7 to 14 business days. Customs duties and import taxes are calculated at checkout."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "How long does international shipping take?",
+      "expected_answer": "International shipping takes 7 to 14 business days.",
+      "reference_contexts": [
+        "International shipping is available to 35 countries and takes 7 to 14 business days. Customs duties and import taxes are calculated at checkout."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "When are customs duties and import taxes calculated for international orders?",
+      "expected_answer": "Customs duties and import taxes are calculated at checkout.",
+      "reference_contexts": [
+        "International shipping is available to 35 countries and takes 7 to 14 business days. Customs duties and import taxes are calculated at checkout."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "How soon after shipping do customers receive a tracking link?",
+      "expected_answer": "Customers receive a tracking link via email and SMS within 2 hours of shipping.",
+      "reference_contexts": [
+        "Once an order ships, customers receive a tracking link via email and SMS within 2 hours and can track shipment status under My Orders using their order ID."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "Where on the ShopEase website can customers track shipment status?",
+      "expected_answer": "Customers can track shipment status under My Orders using their order ID.",
+      "reference_contexts": [
+        "Once an order ships, customers receive a tracking link via email and SMS within 2 hours and can track shipment status under My Orders using their order ID."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "Which payment methods does ShopEase accept?",
+      "expected_answer": "ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, and Cash on Delivery (COD).",
+      "reference_contexts": [
+        "ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, and Cash on Delivery (COD). Cash on Delivery is available only for orders up to $200."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Is UPI accepted as a payment method on ShopEase?",
+      "expected_answer": "Yes, ShopEase accepts UPI along with cards, NetBanking, PayPal, and COD.",
+      "reference_contexts": [
+        "ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, and Cash on Delivery (COD). Cash on Delivery is available only for orders up to $200."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "What is the maximum order value allowed for Cash on Delivery?",
+      "expected_answer": "Cash on Delivery is available only for orders up to $200.",
+      "reference_contexts": [
+        "ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, and Cash on Delivery (COD). Cash on Delivery is available only for orders up to $200."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Can I cancel an order free of charge before warehouse dispatch?",
+      "expected_answer": "Yes, customers can cancel an order free of charge before it has been dispatched from the warehouse.",
+      "reference_contexts": [
+        "Customers can cancel an order free of charge before it has been dispatched from the warehouse. Once dispatched, orders cannot be cancelled directly and must go through the 7-day return process after delivery."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "What happens if I try to cancel an order after it has been dispatched?",
+      "expected_answer": "Once dispatched, orders cannot be cancelled directly and must go through the 7-day return process after delivery.",
+      "reference_contexts": [
+        "Customers can cancel an order free of charge before it has been dispatched from the warehouse. Once dispatched, orders cannot be cancelled directly and must go through the 7-day return process after delivery."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "How many promo codes can be applied to a single order?",
+      "expected_answer": "Only one promo code can be applied per order at checkout.",
+      "reference_contexts": [
+        "Only one promo code can be applied per order at checkout. GST and VAT tax invoices are attached to the order confirmation email and downloadable from My Orders."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "Where can customers download their GST or VAT tax invoice?",
+      "expected_answer": "GST and VAT tax invoices are attached to the order confirmation email and downloadable from My Orders.",
+      "reference_contexts": [
+        "Only one promo code can be applied per order at checkout. GST and VAT tax invoices are attached to the order confirmation email and downloadable from My Orders."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "How long is the warranty on electronics purchased from ShopEase?",
+      "expected_answer": "Electronics purchased on ShopEase carry a 1-year manufacturer warranty from the invoice date.",
+      "reference_contexts": [
+        "Electronics purchased on ShopEase carry a 1-year manufacturer warranty from the invoice date. Accessories such as cables and phone cases carry a 90-day limited warranty."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "What is the warranty period for accessories like cables and phone cases?",
+      "expected_answer": "Accessories such as cables and phone cases carry a 90-day limited warranty.",
+      "reference_contexts": [
+        "Electronics purchased on ShopEase carry a 1-year manufacturer warranty from the invoice date. Accessories such as cables and phone cases carry a 90-day limited warranty."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Within how many days can apparel and footwear be exchanged for another size or color?",
+      "expected_answer": "Apparel and footwear can be exchanged for a different size or color within 10 days of delivery.",
+      "reference_contexts": [
+        "Apparel and footwear can be exchanged for a different size or color within 10 days of delivery at no extra shipping cost. Replacement items ship once the courier scans the returned package."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "Is there an extra shipping fee for size or color exchanges?",
+      "expected_answer": "No, size or color exchanges within 10 days have no extra shipping cost.",
+      "reference_contexts": [
+        "Apparel and footwear can be exchanged for a different size or color within 10 days of delivery at no extra shipping cost. Replacement items ship once the courier scans the returned package."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "When does ShopEase ship a replacement item for an exchange?",
+      "expected_answer": "Replacement items ship once the courier scans the returned package.",
+      "reference_contexts": [
+        "Apparel and footwear can be exchanged for a different size or color within 10 days of delivery at no extra shipping cost. Replacement items ship once the courier scans the returned package."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "What should a customer do if they receive a damaged, defective, or wrong item?",
+      "expected_answer": "They should upload a photo in My Orders within 48 hours of delivery for a free priority replacement.",
+      "reference_contexts": [
+        "If a customer receives a damaged, defective, or wrong item, they should upload a photo in My Orders within 48 hours of delivery for a free priority replacement."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "How many ShopEase Points do customers earn per dollar spent?",
+      "expected_answer": "Registered customers earn 5 ShopEase Points for every $1 spent.",
+      "reference_contexts": [
+        "Registered customers earn 5 ShopEase Points for every $1 spent. 100 ShopEase Points can be redeemed for a $1 discount at checkout, and points expire after 12 months of account inactivity."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "How many ShopEase Points are needed for a $1 checkout discount?",
+      "expected_answer": "100 ShopEase Points can be redeemed for a $1 discount at checkout.",
+      "reference_contexts": [
+        "Registered customers earn 5 ShopEase Points for every $1 spent. 100 ShopEase Points can be redeemed for a $1 discount at checkout, and points expire after 12 months of account inactivity."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "When do ShopEase loyalty reward points expire?",
+      "expected_answer": "ShopEase Points expire after 12 months of account inactivity.",
+      "reference_contexts": [
+        "Registered customers earn 5 ShopEase Points for every $1 spent. 100 ShopEase Points can be redeemed for a $1 discount at checkout, and points expire after 12 months of account inactivity."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "How long is the password reset email verification link valid?",
+      "expected_answer": "The password reset email verification link is valid for 15 minutes.",
+      "reference_contexts": [
+        "Customers can reset a forgotten password from the Sign In page using the email verification link valid for 15 minutes. Two-factor authentication (2FA) can be enabled under Account Security settings."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "Where can a customer enable two-factor authentication (2FA)?",
+      "expected_answer": "Two-factor authentication (2FA) can be enabled under Account Security settings.",
+      "reference_contexts": [
+        "Customers can reset a forgotten password from the Sign In page using the email verification link valid for 15 minutes. Two-factor authentication (2FA) can be enabled under Account Security settings."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "What is ShopEase's customer support email address?",
+      "expected_answer": "Customers can contact support at support@shopease.example.",
+      "reference_contexts": [
+        "Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST. Standard email tickets receive a first response within 12 hours. Customers must provide their order ID when requesting a refund."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "What are ShopEase live chat and email support operating hours?",
+      "expected_answer": "Live chat and email support are available Monday to Saturday from 9:00 AM to 9:00 PM IST.",
+      "reference_contexts": [
+        "Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST. Standard email tickets receive a first response within 12 hours. Customers must provide their order ID when requesting a refund."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "How quickly do standard support email tickets receive a first response?",
+      "expected_answer": "Standard email tickets receive a first response within 12 hours.",
+      "reference_contexts": [
+        "Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST. Standard email tickets receive a first response within 12 hours. Customers must provide their order ID when requesting a refund."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "What information must customers provide when requesting a refund?",
+      "expected_answer": "Customers must provide their order ID when requesting a refund.",
+      "reference_contexts": [
+        "Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST. Standard email tickets receive a first response within 12 hours. Customers must provide their order ID when requesting a refund."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "If I buy a $30 item, how much is standard shipping?",
+      "expected_answer": "Standard domestic shipping costs $4.99 for orders under $50.",
+      "reference_contexts": [
+        "Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50. For orders under $50, standard domestic shipping costs a flat $4.99 fee. Express shipping delivers within 24 to 48 hours for an extra $12 fee."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Does ShopEase offer free shipping on a $75 order?",
+      "expected_answer": "Yes, standard domestic shipping is free on orders above $50.",
+      "reference_contexts": [
+        "Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50. For orders under $50, standard domestic shipping costs a flat $4.99 fee. Express shipping delivers within 24 to 48 hours for an extra $12 fee."
+      ],
+      "relevant_doc_ids": [
+        "shipping_and_delivery.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Can I pay via Cash on Delivery for a $250 order?",
+      "expected_answer": "No, Cash on Delivery is available only for orders up to $200.",
+      "reference_contexts": [
+        "ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, and Cash on Delivery (COD). Cash on Delivery is available only for orders up to $200."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Can I use two discount promo codes together at checkout?",
+      "expected_answer": "No, only one promo code can be applied per order at checkout.",
+      "reference_contexts": [
+        "Only one promo code can be applied per order at checkout. GST and VAT tax invoices are attached to the order confirmation email and downloadable from My Orders."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "Is a broken phone cable covered under warranty and for how long?",
+      "expected_answer": "Accessories such as cables and phone cases carry a 90-day limited warranty.",
+      "reference_contexts": [
+        "Electronics purchased on ShopEase carry a 1-year manufacturer warranty from the invoice date. Accessories such as cables and phone cases carry a 90-day limited warranty."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "How long do I have to upload a photo if the wrong item arrived?",
+      "expected_answer": "You should upload a photo in My Orders within 48 hours of delivery for a free priority replacement.",
+      "reference_contexts": [
+        "If a customer receives a damaged, defective, or wrong item, they should upload a photo in My Orders within 48 hours of delivery for a free priority replacement."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "If I spend $20 on ShopEase, how many loyalty points do I earn?",
+      "expected_answer": "Registered customers earn 5 ShopEase Points per $1 spent, so $20 earns 100 points.",
+      "reference_contexts": [
+        "Registered customers earn 5 ShopEase Points for every $1 spent. 100 ShopEase Points can be redeemed for a $1 discount at checkout, and points expire after 12 months of account inactivity."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Do I get a refund to my card if I paid via Cash on Delivery?",
+      "expected_answer": "No, Cash on Delivery orders are refunded through bank transfer.",
+      "reference_contexts": [
+        "Approved refunds are processed within 5 to 7 business days to the original payment method. Cash on Delivery orders are refunded through bank transfer."
+      ],
+      "relevant_doc_ids": [
+        "refund_policy.pdf"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "Are PayPal payments accepted on ShopEase?",
+      "expected_answer": "Yes, ShopEase accepts PayPal along with cards, UPI, NetBanking, and COD.",
+      "reference_contexts": [
+        "ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, and Cash on Delivery (COD). Cash on Delivery is available only for orders up to $200."
+      ],
+      "relevant_doc_ids": [
+        "orders_and_payments.txt"
+      ],
+      "relevant_chunk_ids": [
+        0
+      ]
+    },
+    {
+      "question": "Can I exchange shoes for a larger size 8 days after delivery?",
+      "expected_answer": "Yes, apparel and footwear can be exchanged within 10 days of delivery at no extra shipping cost.",
+      "reference_contexts": [
+        "Apparel and footwear can be exchanged for a different size or color within 10 days of delivery at no extra shipping cost. Replacement items ship once the courier scans the returned package."
+      ],
+      "relevant_doc_ids": [
+        "warranty_and_exchanges.txt"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "Is customer support open on Sundays?",
+      "expected_answer": "Live chat and email support are available Monday to Saturday from 9:00 AM to 9:00 PM IST.",
+      "reference_contexts": [
+        "Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST. Standard email tickets receive a first response within 12 hours. Customers must provide their order ID when requesting a refund."
+      ],
+      "relevant_doc_ids": [
+        "account_and_support.txt"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    }
+  ]
+}

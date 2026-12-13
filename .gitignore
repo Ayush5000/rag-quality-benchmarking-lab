@@ -1,0 +1,32 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+backend/rag_lab.db
+backend/*.sqlite3
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+shopease-rag-chatbot/**/.env
+
+# Node
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+shopease-rag-chatbot/frontend/node_modules/
+shopease-rag-chatbot/frontend/dist/
+
+# Editor
+.vscode/
+.idea/
+.DS_Store

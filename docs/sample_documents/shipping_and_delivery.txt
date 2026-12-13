@@ -1,0 +1,16 @@
+# ShopEase – Shipping & Delivery Policy
+
+Company: ShopEase (Fictional E-commerce Company)
+
+## 1. Domestic Shipping Options
+- Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50.
+- For orders under $50, standard domestic shipping costs a flat $4.99 fee.
+- Express shipping delivers within 24 to 48 hours for an extra $12 fee.
+
+## 2. International Shipping
+- International shipping is available to 35 countries and takes 7 to 14 business days.
+- Customs duties and import taxes are calculated at checkout.
+
+## 3. Order Tracking
+- Once an order ships, customers receive a tracking link via email and SMS within 2 hours.
+- Customers can also track live shipment status under "My Orders" using their order ID.

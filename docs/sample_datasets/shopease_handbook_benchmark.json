@@ -1,0 +1,240 @@
+{
+  "name": "ShopEase 55-Page Handbook Benchmark (18 Qs)",
+  "description": "Aligned with the 55-page ShopEase Store Policy Handbook for comparing TF-IDF, BM25, Hybrid Rerank, MMR, and OpenAI chatbots.",
+  "questions": [
+    {
+      "question": "How many days do customers have to request a refund after delivery?",
+      "expected_answer": "Customers can request a refund within 7 days of delivery for eligible physical items.",
+      "reference_contexts": [
+        "\u007f Customers can request a refund within 7 days of delivery for eligible physical items. \u007f Returned products must be unused, unwashed, and returned in their original manufacturer packaging with all tags, manuals, and accessories intact. \u007f Damaged or defective products arrived in transit are eligible for a full refund or free replacement. \u007f Customers must provide their order ID when requesting a refund through My Orders or support@shopease.example. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        1
+      ]
+    },
+    {
+      "question": "How are Cash on Delivery (COD) orders refunded?",
+      "expected_answer": "Cash on Delivery orders are refunded through bank transfer after verified bank details are submitted.",
+      "reference_contexts": [
+        "\u007f Approved refunds are processed within 5 to 7 business days after quality inspection at the return hub. \u007f Online prepaid orders (Visa, Mastercard, RuPay, UPI, NetBanking, PayPal) are credited directly to the original payment method. \u007f Cash on Delivery (COD) orders are refunded through bank transfer (NEFT/IMPS/UPI payout) after the customer submits verified bank details. \u007f Bank settlement delays beyond 7 business days depend on the issuing bank's clearing cycle. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        2
+      ]
+    },
+    {
+      "question": "Are ShopEase gift cards refundable?",
+      "expected_answer": "No, ShopEase digital and physical gift cards are strictly non-refundable.",
+      "reference_contexts": [
+        "\u007f ShopEase digital and physical gift cards are strictly non-refundable and cannot be redeemed for cash. \u007f Products damaged due to customer misuse, liquid spills not covered by warranty, unauthorized repairs, or missing serial numbers are not eligible for refunds. \u007f Perishable groceries, opened personal hygiene items, and custom-engraved merchandise cannot be returned unless defective on arrival. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        3
+      ]
+    },
+    {
+      "question": "What is the minimum order amount for free standard domestic shipping?",
+      "expected_answer": "Standard domestic shipping is free on orders above $50, and costs $4.99 under $50.",
+      "reference_contexts": [
+        "\u007f Standard domestic shipping takes 3 to 5 business days across metropolitan and tier-2 zones. \u007f Standard domestic shipping is completely free on orders above $50 (after promo discounts). \u007f For orders under $50, standard domestic shipping costs a flat $4.99 fee. \u007f Remote or rural pin codes may require an additional 1 to 2 business days for last-mile courier delivery. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        4
+      ]
+    },
+    {
+      "question": "How fast is Express shipping and how much extra does it cost?",
+      "expected_answer": "Express shipping delivers within 24 to 48 hours for an extra $12 fee.",
+      "reference_contexts": [
+        "\u007f Express shipping delivers within 24 to 48 hours in eligible serviceable cities for an extra $12 fee. \u007f Orders placed before 2:00 PM IST on business days qualify for same-day warehouse dispatch under Express shipping. \u007f Express shipping fees are refunded only if ShopEase misses the 48-hour delivery window due to carrier error. ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        5
+      ]
+    },
+    {
+      "question": "How many countries does international shipping support and how long does it take?",
+      "expected_answer": "International shipping is available to 35 countries and takes 7 to 14 business days.",
+      "reference_contexts": [
+        "\u007f International shipping is available to 35 countries and takes 7 to 14 business days via partnered air carriers. \u007f Applicable customs duties, import taxes, and cross-border clearance fees are calculated transparently at checkout. \u007f International orders are not eligible for Cash on Delivery and must be prepaid via Visa, Mastercard, or PayPal. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        6
+      ]
+    },
+    {
+      "question": "When do customers receive a tracking link after shipping?",
+      "expected_answer": "Customers receive a live tracking link via email and SMS within 2 hours of shipping.",
+      "reference_contexts": [
+        "\u007f Once an order ships, customers receive a live tracking link via email and SMS within 2 hours. \u007f Customers can track real-time courier milestones inside the My Orders portal using their order ID. \u007f If tracking shows no movement for 72 consecutive hours, customers should contact support@shopease.example for carrier escalation. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        7
+      ]
+    },
+    {
+      "question": "What is the maximum order limit for Cash on Delivery (COD)?",
+      "expected_answer": "Cash on Delivery is available only for domestic orders up to $200.",
+      "reference_contexts": [
+        "\u007f Cash on Delivery (COD) is available only for domestic orders up to $200. \u007f High-value electronics above $200, international shipments, and gift card purchases require prepaid checkout. \u007f Repeated refusal of COD deliveries without valid reason may temporarily disable COD eligibility on an account. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        9
+      ]
+    },
+    {
+      "question": "Can I cancel my order after it has been dispatched?",
+      "expected_answer": "Once dispatched, orders cannot be cancelled directly and must go through the 7-day return process after delivery.",
+      "reference_contexts": [
+        "\u007f Customers can cancel an order free of charge from My Orders before it has been dispatched from the warehouse. \u007f For cancelled prepaid orders, an automatic refund is initiated within 24 hours back to the original payment source. \u007f Once dispatched, orders cannot be cancelled directly and must go through the standard 7-day return process after delivery. ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        10
+      ]
+    },
+    {
+      "question": "How many promo codes can be applied per order?",
+      "expected_answer": "Only one promo code can be applied per order at checkout unless explicitly marked stackable.",
+      "reference_contexts": [
+        "\u007f Only one promo code can be applied per order at checkout unless explicitly marked as stackable. \u007f Promo codes cannot be applied retroactively after an order has been placed. \u007f GST and VAT tax invoices are automatically attached to the order confirmation email and remain downloadable from My Orders. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        11
+      ]
+    },
+    {
+      "question": "How long is the warranty on electronics and accessories?",
+      "expected_answer": "Electronics carry a 1-year manufacturer warranty and accessories carry a 90-day limited warranty.",
+      "reference_contexts": [
+        "\u007f Electronics purchased on ShopEase carry a 1-year manufacturer warranty from the original invoice date. \u007f Accessories such as charging cables, adapters, and phone cases carry a 90-day limited warranty. \u007f Warranty claims require the digital ShopEase invoice and cover manufacturing defects, not physical breakage or water damage. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        12
+      ]
+    },
+    {
+      "question": "Within how many days can apparel and footwear be exchanged for another size?",
+      "expected_answer": "Apparel and footwear can be exchanged within 10 days of delivery at no extra shipping cost.",
+      "reference_contexts": [
+        "\u007f Apparel and footwear can be exchanged for a different size or color within 10 days of delivery at no extra shipping cost. \u007f Replacement items are dispatched automatically once the pickup courier scans the returned package. \u007f Only one free exchange is permitted per order item; subsequent requests are processed as a refund if within 7 days. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        13
+      ]
+    },
+    {
+      "question": "What should I do if I receive a damaged or wrong item?",
+      "expected_answer": "Upload a clear photo in My Orders within 48 hours of delivery for a free priority replacement.",
+      "reference_contexts": [
+        "\u007f If a customer receives a damaged, defective, or wrong item, they should upload a clear photo in My Orders within 48 hours of delivery for a free priority replacement. \u007f In cases where the replacement SKU is out of stock, ShopEase issues a 100% refund including any shipping charges paid. the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        14
+      ]
+    },
+    {
+      "question": "How do ShopEase loyalty reward points work?",
+      "expected_answer": "Customers earn 5 ShopEase Points per $1 spent, 100 points equal a $1 discount, and points expire after 12 months of inactivity.",
+      "reference_contexts": [
+        "\u007f Registered customers earn 5 ShopEase Points for every $1 spent on completed non-cancelled orders. \u007f 100 ShopEase Points can be redeemed for a $1 discount at checkout. \u007f ShopEase Points expire after 12 months of account inactivity. \u007f Points earned on an order are reversed if the order is subsequently returned for a full refund. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        15
+      ]
+    },
+    {
+      "question": "How long is a password reset verification link valid?",
+      "expected_answer": "The password reset email verification link is valid for 15 minutes.",
+      "reference_contexts": [
+        "\u007f Customers can create an account using a valid email address and strong password. \u007f Forgotten passwords can be reset from the Sign In page using an email verification link valid for 15 minutes. \u007f Two-factor authentication (2FA) can be enabled under Account Security settings for extra protection. the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        17
+      ]
+    },
+    {
+      "question": "What are ShopEase live chat and email support hours?",
+      "expected_answer": "Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST.",
+      "reference_contexts": [
+        "\u007f Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST. \u007f Standard email tickets receive a first response within 12 hours. \u007f Priority replacement and payment failure tickets are escalated within 4 business hours. customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        18
+      ]
+    },
+    {
+      "question": "How does the ShopEase 48-hour Price Match Guarantee work?",
+      "expected_answer": "If an identical in-stock item sold directly by ShopEase drops in price within 48 hours, the difference is credited as Store Credit.",
+      "reference_contexts": [
+        "\u007f ShopEase offers a 48-hour Price Match Guarantee if an identical in-stock product sold directly by ShopEase drops in price within 48 hours of purchase. \u007f The price difference is credited as ShopEase Store Credit; flash-sale lightning deals and clearance items are excluded. ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        19
+      ]
+    },
+    {
+      "question": "How many units qualify for Bulk Corporate B2B pricing?",
+      "expected_answer": "Orders of 20 or more units of a single SKU qualify for Corporate Bulk Pricing.",
+      "reference_contexts": [
+        "\u007f Orders of 20 or more units of a single SKU qualify for ShopEase Corporate Bulk Pricing and dedicated GST invoicing. \u007f Bulk B2B orders have a customized return policy requiring unopened carton verification within 7 days of delivery. Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows."
+      ],
+      "relevant_doc_ids": [
+        "ShopEase_Store_Policy_Handbook_55_Pages.pdf"
+      ],
+      "relevant_chunk_ids": [
+        22
+      ]
+    }
+  ]
+}

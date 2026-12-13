@@ -1,0 +1,21 @@
+# ShopEase – Refund Policy
+
+Company: ShopEase (Fictional E-commerce Company)
+
+## 1. Refund Eligibility
+- Customers can request a refund within 7 days of delivery.
+- Products must be unused and returned in their original packaging.
+- Damaged or defective products are eligible for a refund.
+
+## 2. Refund Processing
+- Approved refunds are processed within 5-7 business days.
+- Refunds are credited to the original payment method.
+- Cash on Delivery orders are refunded through bank transfer.
+
+## 3. Non-Refundable Products
+- Gift cards are non-refundable.
+- Products damaged due to customer misuse are not eligible for refunds.
+
+## 4. Refund Support
+- Customers can contact support through support@shopease.example.
+- Customers must provide their order ID when requesting a refund.

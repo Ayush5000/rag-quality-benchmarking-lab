@@ -1,0 +1,162 @@
+# ShopEase Store Official Policy Handbook (55-Page Edition)
+
+## 1. Overview & Store Mission
+- ShopEase Store is a fictional multi-category online retail marketplace offering electronics, apparel, footwear, home essentials, accessories, and digital gift cards.
+- This Store Policy Handbook defines all customer-facing terms covering refunds, returns, domestic and international shipping, payments, Cash on Delivery (COD), order cancellations, warranties, exchanges, loyalty rewards, privacy, marketplace sellers, and customer support SLAs.
+- Every automated support assistant operating on the ShopEase storefront must ground answers strictly in the official policies contained in this handbook.
+Under 1. Overview & Store Mission, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 2. General Refund Eligibility & 7-Day Window
+- Customers can request a refund within 7 days of delivery for eligible physical items.
+- Returned products must be unused, unwashed, and returned in their original manufacturer packaging with all tags, manuals, and accessories intact.
+- Damaged or defective products arrived in transit are eligible for a full refund or free replacement.
+- Customers must provide their order ID when requesting a refund through My Orders or support@shopease.example.
+Under 2. General Refund Eligibility & 7-Day Window, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 3. Refund Processing Timelines & Methods
+- Approved refunds are processed within 5 to 7 business days after quality inspection at the return hub.
+- Online prepaid orders (Visa, Mastercard, RuPay, UPI, NetBanking, PayPal) are credited directly to the original payment method.
+- Cash on Delivery (COD) orders are refunded through bank transfer (NEFT/IMPS/UPI payout) after the customer submits verified bank details.
+- Bank settlement delays beyond 7 business days depend on the issuing bank's clearing cycle.
+Under 3. Refund Processing Timelines & Methods, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 4. Non-Refundable Items & Exceptions
+- ShopEase digital and physical gift cards are strictly non-refundable and cannot be redeemed for cash.
+- Products damaged due to customer misuse, liquid spills not covered by warranty, unauthorized repairs, or missing serial numbers are not eligible for refunds.
+- Perishable groceries, opened personal hygiene items, and custom-engraved merchandise cannot be returned unless defective on arrival.
+Under 4. Non-Refundable Items & Exceptions, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 5. Domestic Standard Shipping Policy
+- Standard domestic shipping takes 3 to 5 business days across metropolitan and tier-2 zones.
+- Standard domestic shipping is completely free on orders above $50 (after promo discounts).
+- For orders under $50, standard domestic shipping costs a flat $4.99 fee.
+- Remote or rural pin codes may require an additional 1 to 2 business days for last-mile courier delivery.
+Under 5. Domestic Standard Shipping Policy, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 6. Express & Priority Delivery
+- Express shipping delivers within 24 to 48 hours in eligible serviceable cities for an extra $12 fee.
+- Orders placed before 2:00 PM IST on business days qualify for same-day warehouse dispatch under Express shipping.
+- Express shipping fees are refunded only if ShopEase misses the 48-hour delivery window due to carrier error.
+Under 6. Express & Priority Delivery, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 7. International Shipping & Customs Duties
+- International shipping is available to 35 countries and takes 7 to 14 business days via partnered air carriers.
+- Applicable customs duties, import taxes, and cross-border clearance fees are calculated transparently at checkout.
+- International orders are not eligible for Cash on Delivery and must be prepaid via Visa, Mastercard, or PayPal.
+Under 7. International Shipping & Customs Duties, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 8. Order Dispatch & Shipment Tracking
+- Once an order ships, customers receive a live tracking link via email and SMS within 2 hours.
+- Customers can track real-time courier milestones inside the My Orders portal using their order ID.
+- If tracking shows no movement for 72 consecutive hours, customers should contact support@shopease.example for carrier escalation.
+Under 8. Order Dispatch & Shipment Tracking, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 9. Accepted Payment Methods & Security
+- ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, ShopEase Store Credit, and Cash on Delivery (COD).
+- All online payments are encrypted via TLS 1.3 and processed through PCI-DSS Level 1 compliant payment gateways.
+- ShopEase never stores raw CVV codes or UPI PINs on store servers.
+Under 9. Accepted Payment Methods & Security, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 10. Cash on Delivery (COD) Rules & Limits
+- Cash on Delivery (COD) is available only for domestic orders up to $200.
+- High-value electronics above $200, international shipments, and gift card purchases require prepaid checkout.
+- Repeated refusal of COD deliveries without valid reason may temporarily disable COD eligibility on an account.
+Under 10. Cash on Delivery (COD) Rules & Limits, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 11. Order Cancellation Policy
+- Customers can cancel an order free of charge from My Orders before it has been dispatched from the warehouse.
+- For cancelled prepaid orders, an automatic refund is initiated within 24 hours back to the original payment source.
+- Once dispatched, orders cannot be cancelled directly and must go through the standard 7-day return process after delivery.
+Under 11. Order Cancellation Policy, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 12. Promo Codes, Coupons & Tax Invoices
+- Only one promo code can be applied per order at checkout unless explicitly marked as stackable.
+- Promo codes cannot be applied retroactively after an order has been placed.
+- GST and VAT tax invoices are automatically attached to the order confirmation email and remain downloadable from My Orders.
+Under 12. Promo Codes, Coupons & Tax Invoices, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 13. Electronics Manufacturer Warranty
+- Electronics purchased on ShopEase carry a 1-year manufacturer warranty from the original invoice date.
+- Accessories such as charging cables, adapters, and phone cases carry a 90-day limited warranty.
+- Warranty claims require the digital ShopEase invoice and cover manufacturing defects, not physical breakage or water damage.
+Under 13. Electronics Manufacturer Warranty, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 14. Apparel & Footwear Size/Color Exchanges
+- Apparel and footwear can be exchanged for a different size or color within 10 days of delivery at no extra shipping cost.
+- Replacement items are dispatched automatically once the pickup courier scans the returned package.
+- Only one free exchange is permitted per order item; subsequent requests are processed as a refund if within 7 days.
+Under 14. Apparel & Footwear Size/Color Exchanges, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 15. Damaged, Defective, or Wrong Item Received
+- If a customer receives a damaged, defective, or wrong item, they should upload a clear photo in My Orders within 48 hours of delivery for a free priority replacement.
+- In cases where the replacement SKU is out of stock, ShopEase issues a 100% refund including any shipping charges paid.
+Under 15. Damaged, Defective, or Wrong Item Received, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 16. ShopEase Loyalty Rewards Program
+- Registered customers earn 5 ShopEase Points for every $1 spent on completed non-cancelled orders.
+- 100 ShopEase Points can be redeemed for a $1 discount at checkout.
+- ShopEase Points expire after 12 months of account inactivity.
+- Points earned on an order are reversed if the order is subsequently returned for a full refund.
+Under 16. ShopEase Loyalty Rewards Program, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 17. Store Credit & Wallet Balance
+- Customers may opt for instant ShopEase Store Credit instead of a bank refund; store credit reflects within 2 hours of pickup scan.
+- Store Credit never expires and can be combined with one promo code at checkout.
+Under 17. Store Credit & Wallet Balance, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 18. Account Registration, Password Reset & 2FA
+- Customers can create an account using a valid email address and strong password.
+- Forgotten passwords can be reset from the Sign In page using an email verification link valid for 15 minutes.
+- Two-factor authentication (2FA) can be enabled under Account Security settings for extra protection.
+Under 18. Account Registration, Password Reset & 2FA, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 19. Customer Support Hours & Response SLAs
+- Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST.
+- Standard email tickets receive a first response within 12 hours.
+- Priority replacement and payment failure tickets are escalated within 4 business hours.
+Under 19. Customer Support Hours & Response SLAs, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 20. Price Match Guarantee
+- ShopEase offers a 48-hour Price Match Guarantee if an identical in-stock product sold directly by ShopEase drops in price within 48 hours of purchase.
+- The price difference is credited as ShopEase Store Credit; flash-sale lightning deals and clearance items are excluded.
+Under 20. Price Match Guarantee, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 21. Pre-Orders & Backordered Items
+- Pre-order items display an estimated release and dispatch date on the product page.
+- Pre-orders can be cancelled anytime before warehouse dispatch for a full refund.
+Under 21. Pre-Orders & Backordered Items, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 22. Flash Sales & Lightning Deals
+- Flash Sale inventory is reserved only after payment confirmation at checkout, not when added to cart.
+- Standard 7-day return eligibility still applies to Flash Sale products unless explicitly marked Final Sale.
+Under 22. Flash Sales & Lightning Deals, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 23. Bulk & Corporate B2B Orders
+- Orders of 20 or more units of a single SKU qualify for ShopEase Corporate Bulk Pricing and dedicated GST invoicing.
+- Bulk B2B orders have a customized return policy requiring unopened carton verification within 7 days of delivery.
+Under 23. Bulk & Corporate B2B Orders, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 24. Third-Party Marketplace Seller Standards
+- Verified third-party sellers on ShopEase must dispatch orders within 48 business hours and honor the storewide 7-day return window.
+- ShopEase Buyer Protection covers all marketplace orders paid through the official ShopEase checkout.
+Under 24. Third-Party Marketplace Seller Standards, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 25. Privacy, Data Protection & Cookie Policy
+- ShopEase collects only order fulfillment, payment verification, and support telemetry data required to deliver purchases.
+- Customers may request account data export or deletion by emailing support@shopease.example from their registered email.
+Under 25. Privacy, Data Protection & Cookie Policy, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 26. Fraud Prevention & Account Security
+- Orders flagged by automated risk scoring may undergo a quick phone or OTP verification before dispatch.
+- ShopEase never asks customers for card PINs, OTPs, or passwords over unsolicited phone calls.
+Under 26. Fraud Prevention & Account Security, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 27. Accessibility & Packaging Sustainability
+- ShopEase uses 100% recyclable corrugated shipping boxes across domestic fulfillment centers.
+- Customers needing accessible invoice formats or screen-reader support may contact support@shopease.example.
+Under 27. Accessibility & Packaging Sustainability, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.
+
+## 28. Policy Updates & Governing Terms
+- ShopEase reviews this Store Policy Handbook quarterly and publishes version updates on the storefront Help Center.
+- The policy version active at the time of order placement governs that order's return, shipping, and warranty terms.
+Under 28. Policy Updates & Governing Terms, ShopEase storefront support bots must verify the customer's Order ID where applicable, state exact timelines and dollar limits clearly, and avoid inventing unstated exceptions. All disputes under this chapter escalate to support@shopease.example within standard SLA windows.

@@ -1,0 +1,96 @@
+{
+  "name": "ShopEase Complete E-Commerce Benchmark (10 Qs)",
+  "description": "End-to-end benchmark dataset covering refunds, shipping, payments, cancellations, warranty, exchanges, loyalty points, and customer support.",
+  "questions": [
+    {
+      "question": "How many days do customers have to request a refund after delivery?",
+      "expected_answer": "Customers can request a refund within 7 days of delivery, provided products are unused and in original packaging.",
+      "reference_contexts": [
+        "Customers can request a refund within 7 days of delivery. Products must be unused and in original packaging."
+      ],
+      "relevant_doc_ids": ["refund_policy.pdf"],
+      "relevant_chunk_ids": [0]
+    },
+    {
+      "question": "How long does it take to process an approved refund and how are Cash on Delivery orders refunded?",
+      "expected_answer": "Approved refunds are processed within 5 to 7 business days to the original payment method, while Cash on Delivery orders are refunded through bank transfer.",
+      "reference_contexts": [
+        "Approved refunds are processed within 5 to 7 business days to the original payment method. Cash on Delivery orders are refunded through bank transfer."
+      ],
+      "relevant_doc_ids": ["refund_policy.pdf"],
+      "relevant_chunk_ids": [1]
+    },
+    {
+      "question": "Are gift cards eligible for a refund?",
+      "expected_answer": "No, gift cards are non-refundable.",
+      "reference_contexts": [
+        "Gift cards are non-refundable. Products damaged due to customer misuse are not eligible for refunds."
+      ],
+      "relevant_doc_ids": ["refund_policy.pdf"],
+      "relevant_chunk_ids": [2]
+    },
+    {
+      "question": "How long does express shipping take and what is the extra fee?",
+      "expected_answer": "Express shipping delivers within 24 to 48 hours for an extra $12 fee.",
+      "reference_contexts": [
+        "Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50. Express shipping delivers within 24 to 48 hours for an extra $12 fee."
+      ],
+      "relevant_doc_ids": ["shipping_and_delivery.txt"],
+      "relevant_chunk_ids": [0]
+    },
+    {
+      "question": "What is the minimum order value for free standard shipping?",
+      "expected_answer": "Standard domestic shipping is free on orders above $50; orders under $50 cost $4.99.",
+      "reference_contexts": [
+        "Standard shipping takes 3 to 5 business days across domestic zones and is free on orders above $50. For orders under $50, standard domestic shipping costs a flat $4.99 fee."
+      ],
+      "relevant_doc_ids": ["shipping_and_delivery.txt"],
+      "relevant_chunk_ids": [0]
+    },
+    {
+      "question": "What is the maximum order limit for Cash on Delivery (COD)?",
+      "expected_answer": "Cash on Delivery is available only for orders up to $200.",
+      "reference_contexts": [
+        "ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, and Cash on Delivery (COD). Cash on Delivery is available only for orders up to $200."
+      ],
+      "relevant_doc_ids": ["orders_and_payments.txt"],
+      "relevant_chunk_ids": [0]
+    },
+    {
+      "question": "Can I cancel my order after it has been dispatched?",
+      "expected_answer": "No, once dispatched orders cannot be cancelled directly and must go through the 7-day return process after delivery.",
+      "reference_contexts": [
+        "Customers can cancel an order free of charge before it has been dispatched from the warehouse. Once dispatched, orders cannot be cancelled directly and must go through the 7-day return process after delivery."
+      ],
+      "relevant_doc_ids": ["orders_and_payments.txt"],
+      "relevant_chunk_ids": [1]
+    },
+    {
+      "question": "How long is the warranty on electronics and accessories?",
+      "expected_answer": "Electronics carry a 1-year manufacturer warranty from the invoice date, and accessories carry a 90-day limited warranty.",
+      "reference_contexts": [
+        "Electronics purchased on ShopEase carry a 1-year manufacturer warranty from the invoice date. Accessories such as cables and phone cases carry a 90-day limited warranty."
+      ],
+      "relevant_doc_ids": ["warranty_and_exchanges.txt"],
+      "relevant_chunk_ids": [0]
+    },
+    {
+      "question": "How do ShopEase loyalty reward points work?",
+      "expected_answer": "Customers earn 5 ShopEase Points per $1 spent, 100 points redeem for a $1 discount, and points expire after 12 months of inactivity.",
+      "reference_contexts": [
+        "Registered customers earn 5 ShopEase Points for every $1 spent. 100 ShopEase Points can be redeemed for a $1 discount at checkout, and points expire after 12 months of account inactivity."
+      ],
+      "relevant_doc_ids": ["account_and_support.txt"],
+      "relevant_chunk_ids": [0]
+    },
+    {
+      "question": "How can customers contact support and what are support hours?",
+      "expected_answer": "Customers can contact live chat or support@shopease.example Monday to Saturday from 9:00 AM to 9:00 PM IST, and must provide their order ID for refund requests.",
+      "reference_contexts": [
+        "Live chat and email support (support@shopease.example) are available Monday to Saturday from 9:00 AM to 9:00 PM IST. Standard email tickets receive a first response within 12 hours."
+      ],
+      "relevant_doc_ids": ["account_and_support.txt", "refund_policy.pdf"],
+      "relevant_chunk_ids": [0]
+    }
+  ]
+}

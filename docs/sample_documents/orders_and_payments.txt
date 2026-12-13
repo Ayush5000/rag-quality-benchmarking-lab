@@ -1,0 +1,15 @@
+# ShopEase – Orders, Payments & Cancellations
+
+Company: ShopEase (Fictional E-commerce Company)
+
+## 1. Accepted Payment Methods
+- ShopEase accepts Visa, Mastercard, RuPay, UPI, NetBanking, PayPal, and Cash on Delivery (COD).
+- Cash on Delivery is available only for orders up to $200.
+
+## 2. Order Cancellation
+- Customers can cancel an order free of charge before it has been dispatched from the warehouse.
+- Once dispatched, orders cannot be cancelled directly and must go through the 7-day return process after delivery.
+
+## 3. Promo Codes & Invoices
+- Only one promo code can be applied per order at checkout.
+- GST/VAT tax invoices are automatically attached to the order confirmation email and downloadable from "My Orders".

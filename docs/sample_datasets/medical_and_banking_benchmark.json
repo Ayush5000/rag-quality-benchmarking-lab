@@ -1,0 +1,53 @@
+{
+  "questions": [
+    {
+      "question": "How long do patients need to fast before blood glucose and lipid profile tests?",
+      "expected_answer": "Fasting blood glucose and lipid profile tests require 10 to 12 hours of overnight fasting with plain water permitted.",
+      "reference_contexts": [
+        "Fasting blood glucose and lipid profile pathology tests require 10 to 12 hours of overnight fasting with plain water permitted."
+      ]
+    },
+    {
+      "question": "What is required to dispense Schedule-H antibiotics from CarePlus Pharmacy?",
+      "expected_answer": "A signed digital or physical prescription dated within the last 30 days from a registered physician is required.",
+      "reference_contexts": [
+        "Schedule-H antibiotics and controlled pain medications cannot be dispensed without a signed digital or physical prescription dated within the last 30 days from a registered physician."
+      ]
+    },
+    {
+      "question": "How many complimentary follow-up visits are included after a video tele-consultation and what is the cancellation rule?",
+      "expected_answer": "One complimentary follow-up review within 7 days is included, and cancellations at least 4 hours prior receive a 100% refund.",
+      "reference_contexts": [
+        "Video tele-consultations include one complimentary follow-up review within 7 days of the initial visit. Appointments cancelled at least 4 hours prior receive a full 100% refund to the original payment source."
+      ]
+    },
+    {
+      "question": "Within how many hours are post-discharge medical records uploaded to the patient portal?",
+      "expected_answer": "Post-discharge EMR and imaging links are uploaded within 24 hours and remain downloadable for 5 years.",
+      "reference_contexts": [
+        "Post-discharge electronic medical records (EMR) and MRI/CT imaging links are uploaded to the CarePlus Patient Portal within 24 hours of discharge and remain downloadable for 5 years."
+      ]
+    },
+    {
+      "question": "What documents are needed for FinTrust Video-KYC verification and how fast does the account activate?",
+      "expected_answer": "Video-KYC requires a PAN card, original Aadhaar or passport, and live GPS check within India, activating within 4 business hours.",
+      "reference_contexts": [
+        "Video-KYC account verification requires a valid PAN card, original Aadhaar or passport, and live GPS check within India. New savings accounts activate within 4 business hours after Video-KYC approval."
+      ]
+    },
+    {
+      "question": "What is the minimum credit score and income needed for a FinTrust Personal Loan?",
+      "expected_answer": "Applicants require a minimum credit score of 720 and net monthly income of Rs. 35,000.",
+      "reference_contexts": [
+        "Salaried applicants for FinTrust Personal Loans require a minimum credit score of 720 and net monthly income of Rs. 35,000."
+      ]
+    },
+    {
+      "question": "What interest rate bonus do senior citizens receive on FinTrust Fixed Deposits?",
+      "expected_answer": "Senior citizens aged 60 and above receive an additional 0.50% annual interest bonus on domestic Fixed Deposits from 1 to 5 years.",
+      "reference_contexts": [
+        "Senior citizens aged 60 and above receive an additional 0.50% annual interest bonus on domestic Fixed Deposits ranging from 1 year to 5 years."
+      ]
+    }
+  ]
+}

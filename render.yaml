@@ -1,0 +1,66 @@
+databases:
+  - name: raglab-db
+    plan: free
+    databaseName: raglab
+    user: raglab_user
+
+services:
+  - type: web
+    name: raglab-backend
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: raglab-db
+          property: connectionString
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: CREDENTIAL_ENCRYPTION_KEY
+        generateValue: true
+      - key: CORS_ORIGINS
+        fromService:
+          type: web
+          name: raglab-frontend
+          property: host
+      - key: ALLOW_LOCAL_INTEGRATIONS
+        value: "false"
+      - key: ENABLE_SENTENCE_TRANSFORMERS
+        value: "false"
+      - key: PYTHON_VERSION
+        value: 3.12.8
+
+  - type: web
+    name: raglab-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          type: web
+          name: raglab-backend
+          property: host
+
+  - type: web
+    name: raglab-medical-demo-api
+    runtime: python
+    plan: free
+    rootDir: external_demo_apis
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn multi_domain_rag_api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
